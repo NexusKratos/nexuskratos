@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.8 — 2026-12-01
+
+- Add a session handoff recording the Ari-only development order, the supported hexe review pattern, the hygiene passes and a hexe-orc start line; repoint `HANDOFF.md`.
+
 ## 0.0.7 — 2026-11-12
 
 - Add a session handoff covering the license policy, building-blocks research, the Opengrep assessment and open owner decisions; repoint `HANDOFF.md`.
