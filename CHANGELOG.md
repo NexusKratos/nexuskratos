@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.9 — 2026-12-06
+
+- Mark the hexe-orc start line in the 2026-12-01 handoff as suspended by the owner's 2026-12-06 order (no new hexe-oai or hexe-orc runs), and record the no-Astra-on-hexe-oai order.
+
 ## 0.0.8 — 2026-12-01
 
 - Add a session handoff recording the Ari-only development order, the supported hexe review pattern, the hygiene passes and a hexe-orc start line; repoint `HANDOFF.md`.

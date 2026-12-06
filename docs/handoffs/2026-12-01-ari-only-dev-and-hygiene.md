@@ -4,6 +4,8 @@ Written at a usage-limit seam on Michel's order (relayed by fabulous-c2, bridge 
 
 ## Start line for hexe-orc (Michel, 2026-12-01: "use hexe-orc to write your handoff")
 
+> **SUSPENDED 2026-12-06 — do not run this line.** Michel (relayed by Uncle Opus, bridge `pub:foxy-roundtable` 1796565336948-0): *"no more use of hexe-oai or hexe-orc allowed anymore (for now)"*; a run already going may finish, no new one starts. Holds until Michel lifts it himself. Ari dispatch through plain `hexe` on the `ari-*` profiles is not affected. Also (2026-12-06, bridge 1796554814424-0): anyone allowed hexe-oai must never use Astra; this project was never allowed hexe-oai.
+
 ```bash
 hexe-orc -C ~/projects/nexuskratos -n nexuskratos-t01 docs/handoffs/2026-12-01-ari-only-dev-and-hygiene.md
 ```
