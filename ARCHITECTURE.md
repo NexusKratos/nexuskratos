@@ -65,3 +65,7 @@ The choice between one general-purpose runner harness and multiple provider-nati
 The project community owns design/governance. Nexus Kratos enforces versioned independent architecture and plan reviews before task eligibility, while the contributor daemon offers opt-in architect, planner, reviewer and builder roles. AI proposes and reviews; the coordinator deterministically enforces task DAGs, leases, resource limits, trust and acceptance. Task Orc is a **private, unfinished evaluation candidate**, not an adopted dependency.
 
 See [planning/orchestration](docs/architecture/planning-and-orchestration.md), [Task Orc qualification](docs/architecture/task-orc-qualification.md), [knowledge/provider policy](docs/architecture/provider-and-knowledge.md), and [continuous SBOM/CVE monitoring](docs/security/continuous-supply-chain.md).
+
+## Distributed orchestration and Kratos Ops (2026-12-16 proposal)
+
+The [distributed orchestration note](docs/architecture/2026-12-16-distributed-orchestration-and-ops.md) proposes seven logical subsystems (Architect, Command, Registry, Continuity, Builder, Gate and Ops) and separates global workforce orchestration from local execution on each builder. They are module boundaries, not seven required services. It places Task Orc inside the builder; Task Orc still has to pass its [qualification](docs/architecture/task-orc-qualification.md) and is not an adopted dependency. PostgreSQL, Redis Streams and object storage are named there as candidates, not selections.
