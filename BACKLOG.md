@@ -15,3 +15,6 @@
 
 - 2026-12-16 | Source: distributed orchestration discussion | **proposed, not implemented:** reconcile the [seven-subsystem and Kratos Ops note](docs/architecture/2026-12-16-distributed-orchestration-and-ops.md) with the 35-task plan and resolve its open design questions (lease and fencing semantics, subsystem interfaces, checkpoint format, cross-tenant scheduling, Task Orc embedding).
 - 2026-12-23 | Source: PR #9 integration | **open:** the README delivery section still says PR #2 is not merged and describes 19 tasks; PR #2 merged and the plan now has 35.
+
+- 2026-12-23 | Source: [app architecture research](docs/reports/2026-12-23-planning-and-builder-app-architecture.md) | **open, owner decisions needed:** launch audience; written questions to Anthropic, OpenAI, Google and GitHub on community work with volunteer-owned API keys; a narrow license exception for unmodified GPL guest kernels; signing-key holders and legal entity; the proposed build order; who funds drafting, reviews and central checks.
+- 2026-12-23 | Source: same research | **open:** if the build order is approved, revise the implementation plan's dependency graph and record the isolation, engine and storage choices as decision records.

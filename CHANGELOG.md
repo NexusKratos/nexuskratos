@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.11 — 2026-12-23
+
+- Add a [research report](docs/reports/2026-12-23-planning-and-builder-app-architecture.md) on how to build the architecture and planning app and the builder app, with five sets of source notes and a verification record. It recommends proving one builder loop first, a disposable virtual machine per task, volunteer-owned API keys, and a guided planning workspace with two human approvals.
+- Record the report's owner decisions and proposed task-order changes. The existing plan and accepted decisions are unchanged.
+
 ## 0.0.10 — 2026-12-23
 
 - Add the proposed [distributed orchestration and Kratos Ops architecture note](docs/architecture/2026-12-16-distributed-orchestration-and-ops.md): seven logical subsystems, a global workforce orchestrator separate from builder-local Task Orc, durable session continuity, and operational controls. Design proposal only; the 35-task plan is unchanged.
