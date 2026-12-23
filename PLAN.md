@@ -33,3 +33,7 @@ The [2026-11-04 ADR](docs/adr/0003-platform-planning-boundaries.md) remains *pro
 ## Distributed orchestration and Kratos Ops — proposed 2026-12-16
 
 Status: draft, design proposal only; no implementation authorized. Written: 2026-12-16. Updated: 2026-12-23. The [architecture note](docs/architecture/2026-12-16-distributed-orchestration-and-ops.md) has not been reconciled with the 35-task plan above, whose tasks and order are unchanged.
+
+## Planning app and builder app build order — proposed 2026-12-23
+
+Status: draft, awaiting owner decision; no implementation authorized. Written and updated: 2026-12-23. The [research report](docs/reports/2026-12-23-planning-and-builder-app-architecture.md) proposes proving the builder loop before the planning app, and lists tasks of the 35-task plan to change, merge or postpone. That plan is unchanged unless the owner approves a revision.
