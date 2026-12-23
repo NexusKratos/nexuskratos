@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.0.10 — 2026-12-23
+
+- Add the proposed [distributed orchestration and Kratos Ops architecture note](docs/architecture/2026-12-16-distributed-orchestration-and-ops.md): seven logical subsystems, a global workforce orchestrator separate from builder-local Task Orc, durable session continuity, and operational controls. Design proposal only; the 35-task plan is unchanged.
+- Reference the note from README, ARCHITECTURE, PLAN, BACKLOG and PROGRESS, and refresh `HANDOFF.md` now that the dependency license policy (PR #8) is merged.
+
 ## 0.0.9 — 2026-12-06
 
 - Mark the hexe-orc start line in the 2026-12-01 handoff as suspended by the owner's 2026-12-06 order (no new hexe-oai or hexe-orc runs), and record the no-Astra-on-hexe-oai order.

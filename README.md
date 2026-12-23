@@ -135,6 +135,7 @@ The [existing implementation-plan PR #2](https://github.com/NexusKratos/nexuskra
 - [Contributor UX, state machines and notifications](docs/vision/contributor-journey.md)
 - [System architecture and contracts](docs/architecture/system.md)
 - [Framework, project repositories, domain proposal and community management](docs/architecture/project-boundaries.md)
+- [Distributed orchestration and Kratos Ops proposal](docs/architecture/2026-12-16-distributed-orchestration-and-ops.md)
 - [Mermaid architecture, security and workflow diagrams](docs/architecture/diagrams.md)
 - [Threat model, scanner stages and security requirements](docs/security/threat-model.md)
 - [Brainstorming: questions, decisions and concerns](docs/brainstorming/2026-11-05-design-notes.md)

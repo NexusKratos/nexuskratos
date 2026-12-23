@@ -29,3 +29,7 @@ Status: **documentation complete for integration; implementation not started**. 
 [Reconciled implementation plan](docs/plans/2026-11-04-platform-implementation.md) retains the original 19 tasks and introduces T20–T25 for security scanner gating, external/multiple project-repository authorization, Community Manager/catalog governance, GitHub-free donor UX, redacted notifications and recognition, and signed verified release binaries. All 25 tasks have dependency edges and acceptance tests. Domain roles are proposals only; no live routing changes.
 
 The [2026-11-04 ADR](docs/adr/0003-platform-planning-boundaries.md) remains *proposed*, especially database/provider/isolation details. The single-harness versus native-harness choice remains **deferred**. Real implementation requires its own instruction, compatibility/terms checks and failure-mode evidence.
+
+## Distributed orchestration and Kratos Ops — proposed 2026-12-16
+
+Status: draft, design proposal only; no implementation authorized. Written: 2026-12-16. Updated: 2026-12-23. The [architecture note](docs/architecture/2026-12-16-distributed-orchestration-and-ops.md) has not been reconciled with the 35-task plan above, whose tasks and order are unchanged.
