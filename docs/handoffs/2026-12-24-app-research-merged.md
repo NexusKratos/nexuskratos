@@ -1,11 +1,11 @@
 # Handoff — app research merged, owner decisions open (2026-12-24)
 
-Written at a usage-limit seam on Michel's order of 2026-12-24 11:02 (relayed by Foxy, bridge `pub:foxy-roundtable` 1798103016757-0). No work was in progress. Supersedes [2026-12-01](2026-12-01-ari-only-dev-and-hygiene.md) as the current seam; that handoff's repository state, next steps and Ari-only development order are out of date.
+Written at a usage-limit seam on Michel's order of 2026-12-24 11:02 (relayed by Foxy, bridge `pub:foxy-roundtable` 1798103016757-0). No work was in progress. Refreshed 2026-12-26 at 0.0.13 for Michel's new order on who does the work (see Standing orders); nothing else changed. Supersedes [2026-12-01](2026-12-01-ari-only-dev-and-hygiene.md) as the current seam; that handoff's repository state and next steps are out of date.
 
 ## Repository state
 
 - `NexusKratos/nexuskratos`, `main` at `a277d3628af11b8f8ef3018aeef6e9cd8d888e74`, `VERSION` 0.0.11, equal to `origin/main`.
-- This handoff is version 0.0.12 on branch `docs/2026-12-24-handoff`, delivered by pull request. Merging it is Michel's call.
+- This handoff is on branch `docs/2026-12-24-handoff` (written at 0.0.12, refreshed at 0.0.13), delivered by [PR #11](https://github.com/NexusKratos/nexuskratos/pull/11). Merging it is Michel's call.
 - Documents only: no code, dependencies, build output or CI workflows. One checkout, no extra worktrees, no stashes.
 
 ## Verified done since 2026-12-01
@@ -36,13 +36,14 @@ Older decisions that remain open (GPL/LGPL tools as separate programs, model-wei
 1. Michel: merge this handoff's pull request.
 2. When Michel says "draft the provider questions": write the letters for Michel to send. Do not send them.
 3. If Michel accepts the build order: revise the [35-task plan](../plans/2026-11-04-platform-implementation.md) and its decision records, then present the revision for approval.
-4. Only when Michel lifts the implementation hold: start with the feasibility and contract gate (T01).
+4. Only when Michel lifts the implementation hold: start with the feasibility and contract gate (T01), dispatched to Ari through hexe with Claude coordinating.
 5. Small open defect: the README delivery section still says PR #2 is unmerged and describes 19 tasks; it is merged and the plan has 35.
 
 ## Standing orders
 
 - **The implementation hold stands** until Michel lifts it.
-- Claude sessions do development themselves while Ari is out of tokens (relayed 2026-12-23; Ari was expected back around 2026-12-27). Ask before returning to Ari-only development.
+- **Claude orchestrates only; Ari does the work through hexe** (Michel, 2026-12-26 01:58, relayed by Uncle Opus: Ari's tank is full, and a session with no running task acts "as orchestrator only"). This session had no running task. It replaces the 2026-12-23 order that Claude sessions do development themselves.
+- The `agy` hand with the neon model is available through hexe for code reviews (same order). It has not been used in this project; run `hexe --llm-guide` before the first dispatch to either.
 - No Fable model without Michel's consent. `hexe-orc` and `hexe-oai` need Michel's approval for each use.
 - Heavy steps start only when a fresh 1-minute load is below 25. This project has none today.
 

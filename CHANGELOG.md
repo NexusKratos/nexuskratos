@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.13 — 2026-12-26
+
+- Refresh the current handoff: Claude sessions without a running task orchestrate only and dispatch work to Ari through hexe, replacing the 2026-12-23 order.
+
 ## 0.0.12 — 2026-12-24
 
 - Add a [session handoff](docs/handoffs/2026-12-24-app-research-merged.md) recording the merged app research, the open owner decisions and the next steps; repoint `HANDOFF.md`.
