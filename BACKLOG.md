@@ -18,3 +18,5 @@
 
 - 2026-12-23 | Source: [app architecture research](docs/reports/2026-12-23-planning-and-builder-app-architecture.md) | **open, owner decisions needed:** launch audience; written questions to Anthropic, OpenAI, Google and GitHub on community work with volunteer-owned API keys; a narrow license exception for unmodified GPL guest kernels; signing-key holders and legal entity; the proposed build order; who funds drafting, reviews and central checks.
 - 2026-12-23 | Source: same research | **open:** if the build order is approved, revise the implementation plan's dependency graph and record the isolation, engine and storage choices as decision records.
+- 2026-12-26 | Source: provider questions | **open, owner action:** complete and send the [draft letters](docs/letters/2026-12-26-provider-questions.md), then record each written reply.
+- 2026-12-26 | Source: provider questions | **open:** the README invites volunteers with "an AI coding subscription", but the research recommends keeping subscription logins off until a provider agrees in writing. Align the README before the letters go out, because the providers will read it.
