@@ -17,3 +17,5 @@ The NexusKratos platform runtime is not implemented. Warboard remains under acti
 2026-12-23: PR #8 (dependency license policy, building-blocks survey, handoffs) merged on the owner's instruction. The 2026-12-16 distributed orchestration and Kratos Ops note is recorded and referenced as a design proposal. No code exists; implementation remains on hold.
 
 2026-12-23: deep research on the planning app and builder app completed and [reported](docs/reports/2026-12-23-planning-and-builder-app-architecture.md). Its decisive figures and quoted provider terms were re-checked at the source. Nothing was installed or run; no code exists and implementation remains on hold.
+
+2026-12-26 — PR #12 merged the four draft provider letters and handoff. The README now explains the open permission questions and links to the 35-task plan. The letters remain unsent and implementation remains on hold.
