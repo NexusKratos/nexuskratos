@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.16 — 2026-12-26
+
+- Clarify that provider permission for volunteer account use is unresolved. Correct the README’s delivery section and link to the current 35-task plan.
+
 ## 0.0.15 — 2026-12-26
 
 - Add a [session handoff](docs/handoffs/2026-12-26-provider-letters-drafted.md) and repoint `HANDOFF.md`.

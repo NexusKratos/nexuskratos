@@ -10,7 +10,9 @@
 
 ## Open source should be easier to contribute to
 
-Imagine you have spare compute, an AI coding subscription or API access, and a few hours to help projects you believe in. You should not have to learn GitHub, coordinate agents, manage branches, invoke a CLI by hand or watch a terminal all day.
+Imagine you have a few hours to spare and want to put your computer to work for an open-source project you care about. You should be able to help without learning GitHub, managing branches or watching a terminal all day.
+
+**Can I use my AI coding subscription?** That question is still open. Our [research](docs/reports/2026-12-23-planning-and-builder-app-architecture.md) recommends keeping subscription sign-in disabled unless the provider confirms in writing that volunteers may use it for automated community work. Use of personal pay-as-you-go API keys for this work also needs provider confirmation.
 
 **Nexus Kratos aims to make contribution as simple as: install a verified daemon, sign in, choose trusted projects, set resources and safety limits, then enable automation.** The system would pick compatible tasks, run them locally within your limits, gather evidence, route work through independent review and submit protected GitHub pull requests. Your dashboard, email or Telegram would keep you informed.
 
@@ -127,7 +129,7 @@ Read the [planning architecture](docs/architecture/planning-and-orchestration.md
 3. **Marketplace and donor UX:** project suggestion/moderation, accounts, catalog, device pairing, guided limits, local dashboard, notifications and recognition.
 4. **Operations and qualification:** multi-project fairness, Warboard adapter, backup/restore, supported-platform suites, self-hosting and trusted binary distribution.
 
-The [existing implementation-plan PR #2](https://github.com/NexusKratos/nexuskratos/pull/2) proposes a detailed 19-task technical plan and is **not yet incorporated into main**; reconcile its milestones with this newer marketplace vision before merging.
+The [implementation plan](docs/plans/2026-11-04-platform-implementation.md) merged into `main` through [PR #2](https://github.com/NexusKratos/nexuskratos/pull/2) and now covers 35 tasks across these four stages. **Implementation is on hold.** The first planned step is to test feasibility before building the platform.
 
 ## Design documentation
 
