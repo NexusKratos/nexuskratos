@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.15 — 2026-12-26
+
+- Add a [session handoff](docs/handoffs/2026-12-26-provider-letters-drafted.md) and repoint `HANDOFF.md`.
+
 ## 0.0.14 — 2026-12-26
 
 - Add [draft letters](docs/letters/2026-12-26-provider-questions.md) asking Anthropic, OpenAI, Google and GitHub whether volunteers may use their own accounts for community work. They have not been sent.
