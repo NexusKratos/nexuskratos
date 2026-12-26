@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.0.13 — 2026-12-26
+
+- Refresh the current handoff: Claude sessions without a running task orchestrate only and dispatch work to Ari through hexe, replacing the 2026-12-23 order.
+
+## 0.0.12 — 2026-12-24
+
+- Add a [session handoff](docs/handoffs/2026-12-24-app-research-merged.md) recording the merged app research, the open owner decisions and the next steps; repoint `HANDOFF.md`.
+
 ## 0.0.11 — 2026-12-23
 
 - Add a [research report](docs/reports/2026-12-23-planning-and-builder-app-architecture.md) on how to build the architecture and planning app and the builder app, with five sets of source notes and a verification record. It recommends proving one builder loop first, a disposable virtual machine per task, volunteer-owned API keys, and a guided planning workspace with two human approvals.
